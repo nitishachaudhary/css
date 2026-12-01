@@ -1,0 +1,29 @@
+*{
+    margin:0px;
+    padding:0px;
+}
+#container{
+    width:1320px;
+    min-height:500px;
+    background-color: rgb(224, 93, 53);
+    border-radius: 0px 25px 0px 25px;
+    margin:auto auto;
+}
+#nav{
+    width:1320px;
+    min-heiht:50px;
+    background-color: blueviolet;
+}
+#nav ul{
+    list-style-type: none;
+}
+#nav ul li{
+    margin:5px;
+    padding:5px;
+}
+.row{min-height:5px;}
+.col100{width:100%;}
+.col75{width:75%; float:left}
+.col50{width:50%; float:left}
+.col25{width:25%; float:left}
+.clear{clear:both;}
